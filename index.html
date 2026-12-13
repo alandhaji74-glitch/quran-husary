@@ -13,7 +13,13 @@
 <section class="player card">
 <div class="now"><span>السورة المختارة</span><strong id="currentName">الفاتحة</strong></div>
 <audio id="audio" controls preload="metadata"></audio>
-<div class="actions"><button id="playBtn">تشغيل</button><button id="downloadBtn" class="gold">تنزيل السورة دون إنترنت</button></div>
+<div class="ayah-controls">
+<label for="ayahNumber">ابدأ من الآية رقم:</label>
+<input id="ayahNumber" type="number" min="1" value="1" inputmode="numeric">
+<button id="playFromAyah">تشغيل من هذه الآية</button>
+<button id="pauseBtn" class="stop">إيقاف</button>
+</div>
+<div class="actions"><button id="playBtn">تشغيل من البداية</button><button id="downloadBtn" class="gold">تنزيل السورة دون إنترنت</button></div>
 <p id="status" role="status">اختر سورة للبدء.</p>
 <div class="progress"><div id="progressBar"></div></div>
 </section>
@@ -26,6 +32,6 @@
 <div id="verses" class="verses">اختر سورة لعرض آياتها.</div>
 </section>
 </main>
-<footer>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا</footer>
+<footer>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا<br><small>تطوير التطبيق: Aland Haji</small></footer>
 <script src="app.js"></script>
 </body></html>
