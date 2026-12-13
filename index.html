@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#073b2a"><meta name="description" content="القرآن الكريم بصوت الشيخ محمود خليل الحصري - المصحف المرتل">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<title>القرآن الكريم - الحصري</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="ornament">۞</div><h1>القرآن الكريم</h1><p>بصوت الشيخ محمود خليل الحصري</p><small>المصحف المرتل · رواية حفص عن عاصم</small></header>
+<main>
+<section class="intro"><div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><p>استمع واقرأ، واحفظ السور على جهازك للاستماع دون إنترنت.</p></section>
+<section class="player card">
+<div class="now"><span>السورة المختارة</span><strong id="currentName">الفاتحة</strong></div>
+<audio id="audio" controls preload="metadata"></audio>
+<div class="actions"><button id="playBtn">تشغيل</button><button id="downloadBtn" class="gold">تنزيل السورة دون إنترنت</button></div>
+<p id="status" role="status">اختر سورة للبدء.</p>
+<div class="progress"><div id="progressBar"></div></div>
+</section>
+<section class="card">
+<div class="section-head"><h2>سور القرآن الكريم</h2><input id="search" type="search" placeholder="ابحث عن سورة..."></div>
+<div id="surahList" class="surah-list"><p>جارٍ تحميل قائمة السور...</p></div>
+</section>
+<section class="card reading">
+<div class="section-head"><h2 id="readTitle">قراءة القرآن</h2><span class="muted">الرسم العثماني</span></div>
+<div id="verses" class="verses">اختر سورة لعرض آياتها.</div>
+</section>
+</main>
+<footer>اللهم اجعل القرآن ربيع قلوبنا ونور صدورنا</footer>
+<script src="app.js"></script>
+</body></html>
